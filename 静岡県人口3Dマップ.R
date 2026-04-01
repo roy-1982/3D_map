@@ -30,7 +30,7 @@ ggplot(data = shizuoka_shp) +
 
 #--------------------------------------------
 
-appId <- "a0cd070d1ad1dd8030c1aabdabc50ee32902c254"
+appId <- Sys.getenv("ESTAT_APPID")
 data <- estat_getStatsData(appId = appId, statsDataId = "0000020201", cdCat01 = "A2301")
 
 shizuoka_city_stats <- data %>%
